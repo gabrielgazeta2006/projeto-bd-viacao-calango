@@ -1,12 +1,11 @@
-# Projeto Lógico de Banco de Dados - Viação Calango 
+# Projeto Lógico - Viação Calango 
 
+Este é o projeto lógico de banco de dados criado para o sistema da **Viação Calango**. Ele foi desenvolvido com base no minimundo do trabalho da faculdade e tem como objetivo principal organizar:
 
-
-1. **Gestão de Frota e Manutenção:** Ônibus possuem capacidades específicas (23, 28 ou 32 lugares) e tipos (Leito, Semi-leito, Executivo). O sistema controla a quilometragem e exige revisão a cada 10.000 km rodados, não alocando veículos pendentes de revisão.
-2. **Jornada de Motoristas:** Um motorista não pode dirigir ininterruptamente por mais de 6 horas ou 400 km. O sistema gerencia as trocas de motoristas nas paradas da rota.
-3. **Precificação Dinâmica:** O valor das passagens varia de acordo com o tipo de ônibus, trecho escolhido (percurso completo ou parcial), tempo de antecedência da compra e promoções.
-4. **Alocação de Assentos:** Passageiros podem embarcar e desembarcar em diferentes paradas da rota. O sistema gerencia os espaços vazios, otimizando a alocação de poltronas por trechos.
-5. **Canais de Venda:** Pagamentos aceitos via internet (cartão) ou nos guichês físicos (dinheiro/cartão) operados por funcionários.
+- O controle da frota de ônibus e suas manutenções.
+- As rotas de viagem e os trechos de cada parada.
+- A escala e o limite de tempo de direção dos motoristas.
+- A venda de passagens (pela internet e nos guichês físicos).
 
 ---
 
