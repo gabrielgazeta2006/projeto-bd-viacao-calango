@@ -198,3 +198,34 @@ JOIN passageiro pa ON p.id_passageiro = pa.id_passageiro
 JOIN parada po ON p.id_parada_embarque = po.id_parada
 JOIN parada pd ON p.id_parada_desembarque = pd.id_parada
 WHERE p.id_viagem = 1;
+
+
+
+
+INSERT INTO revisao (data_revisao, km_revisao, id_onibus)
+VALUES ('2026-12-05', 10050, 1);
+
+-- Alterações (UPDATE) nas demais tabelas
+UPDATE revisao SET km_revisao = 10100 WHERE id_revisao = 1;
+UPDATE motorista SET nome = 'Carlos Eduardo Souza' WHERE id_motorista = 1;
+UPDATE rota SET nome_descricao = 'Rio de Janeiro - Belo Horizonte (Direto)' WHERE id_rota = 1;
+UPDATE parada SET eh_ponto_troca_motorista = TRUE WHERE id_parada = 3;
+UPDATE trecho_rota SET tempo_estimado_horas = 3.50 WHERE id_rota = 1 AND id_parada_origem = 1;
+UPDATE viagem SET data_hora_saida = '2026-12-10 09:00:00' WHERE id_viagem = 1;
+UPDATE alocacao_motorista SET horas_conducao_prevista = 3.50 WHERE id_alocacao = 1;
+UPDATE passageiro SET email = 'lucas.almeida@email.com' WHERE id_passageiro = 1;
+UPDATE funcionario_guiche SET local_rodoviaria = 'Rodoviaria Novo Rio - Guiche 04' WHERE id_funcionario = 1;
+UPDATE tarifa_preco SET valor_parametrizado = 135.00 WHERE id_tarifa = 1;
+
+
+DELETE FROM revisao WHERE id_revisao = 99;
+DELETE FROM alocacao_motorista WHERE id_alocacao = 99;
+DELETE FROM viagem WHERE id_viagem = 99;
+DELETE FROM trecho_rota WHERE id_rota = 99 AND id_parada_origem = 99;
+DELETE FROM parada WHERE id_parada = 99;
+DELETE FROM rota WHERE id_rota = 99;
+DELETE FROM motorista WHERE id_motorista = 99;
+DELETE FROM onibus WHERE id_onibus = 99;
+DELETE FROM passageiro WHERE id_passageiro = 99;
+DELETE FROM funcionario_guiche WHERE id_funcionario = 99;
+DELETE FROM tarifa_preco WHERE id_tarifa = 99;
