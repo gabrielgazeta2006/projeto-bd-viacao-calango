@@ -198,6 +198,9 @@ JOIN passageiro pa ON p.id_passageiro = pa.id_passageiro
 JOIN parada po ON p.id_parada_embarque = po.id_parada
 JOIN parada pd ON p.id_parada_desembarque = pd.id_parada
 WHERE p.id_viagem = 1;
+--adicionei esse insert agora pra passagem professor 
+INSERT INTO passagem (data_hora_compra, poltrona, canal_venda, forma_pagamento, valor_final, id_viagem, id_passageiro, id_funcionario, id_parada_embarque, id_parada_desembarque) 
+    VALUES ('2026-12-01 10:30:00', 12, 'Internet', 'Cartao', 120.00, 1, 1, NULL, 1, 2);
 
 
 
